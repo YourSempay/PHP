@@ -1,0 +1,259 @@
+* {
+    box-sizing: border-box;
+}
+|
+        body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background: #fff7f2;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Заголовок */
+#headname1 {
+    background-color: #ff6347;
+    text-align: center;
+    color: white;
+    font-family: 'Pacifico', cursive;
+    padding: 30px 20px;
+    font-size: 36px;
+    margin: -10px;
+
+}
+
+/* Навигаия */
+nav {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    border-radius: 0 0 20px 20px;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ff6347;
+    font-weight: 600;
+    font-size: 18px;
+    position: relative;
+    transition: color 0.3s;
+}
+nav a:hover,
+nav a:focus {
+    color: #e5533c;
+}
+nav a::after {
+    content: '';
+    display: block;
+    height: 3px;
+    width: 0%;
+    background: #ff6347;
+    transition: width 0.3s;
+    border-radius: 2px;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+}
+nav a:hover::after {
+    width: 100%;
+}
+
+/* Основа короч*/
+section {
+    padding: 60px 20px 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 700;
+    font-size: 36px;
+    color: #ff6347;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.roll-card {
+    position: relative;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    width: 280px;
+    overflow: visible;
+    transition: transform 0.6s, box-shadow 0.3s;
+
+    cursor: pointer;
+}
+
+.roll-card:hover {
+    transform: translateY(-8px) scale(1.1);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+
+
+}
+
+.roll-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.95);
+    transition: filter 0.3s;
+}
+
+.roll-card:hover img {
+    filter: brightness(1.05);
+}
+
+.roll-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.roll-details h3 {
+    margin: 0 0 15px;
+    font-size: 24px;
+    color: #ff6347;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+
+.discount-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80px;
+    height: 40px;
+    background-color: #ff6347;
+    border-radius: 40px;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    line-height: 40px;
+    user-select: none;
+    transform: rotate(25deg);
+
+    box-shadow: 0 2px 6px rgba(255, 99, 71, 0.6);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/*
+.discount-badge::after {
+    content: "";
+    border-radius: 40px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    background-color: #ff6347;
+    z-index: -1;
+}
+*/
+
+.roll-card {
+    position: relative;
+}
+
+.old-price {
+    margin-left: 10px;
+    color: #999;
+    font-weight: 400;
+    font-size: 16px;
+    text-decoration: line-through;
+}
+
+.order-btn {
+    display: inline-block;
+    background-color: #ff6347;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    box-shadow: 0 6px 10px rgba(255, 99, 71, 0.4);
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.order-btn:hover,
+.order-btn:focus {
+    background-color: #e5533c;
+    box-shadow: 0 8px 15px rgba(229, 83, 60, 0.6);
+}
+
+/* Контакты */
+#contacts p {
+    text-align: center;
+    font-size: 18px;
+    margin: 10px 0;
+    color: #444;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    letter-spacing: 0.05em;
+    user-select: none;
+}
+
+/* Flfbgyjcm */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+    .roll-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    nav {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+    #headname1 {
+        font-size: 32px;
+        padding: 20px 10px;
+    }
+    section h2 {
+        font-size: 28px;
+    }
+    nav a {
+        font-size: 16px;
+    }
+    .order-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}

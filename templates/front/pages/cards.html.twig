@@ -1,0 +1,34 @@
+{% extends 'front/layout.html.twig' %}
+{% block cards %}
+
+    {% for article in articles %}
+
+            {% if article.sizediscount == 0  %}
+                    <div class="roll-card">
+                        <img src="{{ article.cover_image }}">
+                        <div class="roll-details">
+                            <h3>{{article.title}}</h3>
+                            <div class="price">{{ article.pricenow }} ₽</div>
+                            <a href="/templates/pages/order.php" class="order-btn">Заказать</a>
+                        </div>
+                    </div>
+
+            {% else %}
+                    <div class="roll-card">
+                    <div class="discount-badge">{{ article.sizediscount }}%</div>
+                    <img src="{{ article.cover_image }}">
+                    <div class="roll-details">
+                        <h3>{{ article.title }}</h3>
+                        <div class="price">
+                            {{ article.pricenow }} ₽
+                            <span class="old-price">{{ article.priceold }} ₽</span>
+                        </div>
+                        <a href="/templates/pages/order.php" class="order-btn">Заказать</a>
+                    </div>
+                    </div>
+
+            {% endif %}
+
+    {% endfor %}
+
+{% endblock %}

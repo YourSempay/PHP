@@ -1,0 +1,74 @@
+[
+    {
+      "id": 1,
+      "title": "Эби Темпура",
+      "sizediscount": -20,
+      "pricenow": 350,
+      "priceold": 420,
+      "cover_image": "https://www.bakenroll.az/ru/image/tamaqo-min.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Айрис Суджу",
+      "sizediscount": -10,
+      "pricenow": 400,
+      "priceold": 440,
+      "cover_image": "https://www.bakenroll.az/ru/image/taki-roll.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Спайси Тунец",
+      "sizediscount": 0,
+      "pricenow": 420,
+      "priceold": 420,
+      "cover_image": "https://www.bakenroll.az/ru/image/cuka-roll-retush.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Филадельфия",
+      "sizediscount": -15,
+      "pricenow": 430,
+      "priceold": 495,
+      "cover_image": "https://www.bakenroll.az/ru/image/california-crab-roll.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Эби Нойрис",
+      "sizediscount": -25,
+      "pricenow": 650,
+      "priceold": 813,
+      "cover_image": "https://www.bakenroll.az/ru/image/roll-kaliforniya-khot.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Акидю Темпура",
+      "sizediscount": -20,
+      "pricenow": 600,
+      "priceold": 720,
+      "cover_image": "https://www.bakenroll.az/ru/image/amerika-hot-roll.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Ля Креветка",
+      "sizediscount": 0,
+      "pricenow": 790,
+      "priceold": 790,
+      "cover_image": "https://www.bakenroll.az/ru/image/bonito-roll.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Маки с копченым угрем",
+      "sizediscount": -30,
+      "pricenow": 450,
+      "priceold": 585,
+      "cover_image": "https://www.bakenroll.az/ru/image/maki-with-smoked-eel.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Горячий ролл Мидори с креветками",
+      "sizediscount": -15,
+      "pricenow": 480,
+      "priceold": 552,
+      "cover_image": "https://www.bakenroll.az/ru/image/midori-goryachiy-roll-s-krevetkami.jpg"
+    }
+  ]
