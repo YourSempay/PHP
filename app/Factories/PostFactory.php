@@ -21,4 +21,7 @@ class PostFactory implements PostFactoryInterface
             (string)($data['cover_image']),
         );
     }
+//{
+//
+//}
 }
